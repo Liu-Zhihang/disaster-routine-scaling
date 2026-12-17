@@ -1,0 +1,91 @@
+{
+  "smoother": "Unconstrained natural cubic spline, equal weight per county-event",
+  "knot_percentiles": [
+    10,
+    50,
+    90
+  ],
+  "knots_pp": [
+    0.20904833605867051,
+    9.172030376900187,
+    39.542776082356106
+  ],
+  "coefficients": [
+    -0.15424869059377466,
+    1.407426840150001,
+    -1.2911018639761596
+  ],
+  "draws": 1999,
+  "valid_draws": 1999,
+  "seed": 20261207,
+  "resampling_unit": "physical disaster",
+  "interval": "Pointwise whole-event bootstrap percentile 95% over the observed x range",
+  "range_spanned_by_at_least_95pct_of_resamples_pp": [
+    -1.979445045361305,
+    38.87424051568559
+  ],
+  "pearson_r": 0.7978969775325855,
+  "pearson_95": [
+    0.21839396663262844,
+    0.9089053119722731
+  ],
+  "increase_in_slope_15_to_30_vs_0_to_15_pp_per_10pp": -0.4883976139929535,
+  "increase_in_slope_95": [
+    -1.481140450919849,
+    -0.15750544060548802
+  ],
+  "leave_one_disaster_out_r": {
+    "Delta_2020_Lafayette": 0.8006692206814597,
+    "Detroit_flood_2021": 0.795058853070327,
+    "Henri_2021_NYC": 0.7915162480091571,
+    "Ian_2022_FortMyers": 0.7896917155867954,
+    "Ida_2021": 0.8314027327648904,
+    "Isaias_2020_NYC": 0.7629729452779109,
+    "Laura_2020": 0.8039703803936367,
+    "Nicholas_2021_Houston": 0.8021502187098839,
+    "Zeta_2020_NewOrleans": 0.7969758673232007,
+    "dorian_2019": 0.795816253644842,
+    "february_winter_storm_sequence_20210210": 0.4905931843339355,
+    "hanna_2020": 0.7982497320312524,
+    "iowa_derecho_20200810": 0.7914322003641191,
+    "midwest_derecho_20211215": 0.7982692023695692,
+    "oklahoma_ice_storm_20201026": 0.7908853539015893,
+    "sally_2020": 0.8612462665841358,
+    "virginia_snowstorm_20220103": 0.7999556168660895,
+    "western_wind_fire_system_20200907": 0.7932484125171207
+  },
+  "physical_events": 18,
+  "county_events": 118,
+  "distinct_counties": 103,
+  "distinct_scored_tracts_in_cohort": 10728,
+  "improved": 112,
+  "improved_ge5": 71,
+  "units_ge5": 72,
+  "units_lt5": 46,
+  "median_gain_lt5_pp": 0.03640606396025037,
+  "units_with_expansion": 10,
+  "observed_x_range_pp": [
+    -2.785767786697757,
+    50.96908163573238
+  ],
+  "observed_y_range_pp": [
+    -0.27779294945219135,
+    5.184011814092386
+  ],
+  "mean_of_unit_gains_pp": 1.4807216383915782,
+  "pooled_all_gain_pp": 1.369086118407671,
+  "pooled_strong_training_gain_pp": 2.311902246651716,
+  "finite_directions": 228,
+  "finite_individual_rmse_pp": 7.101848077452602,
+  "finite_tract_average_rmse_pp": 8.771035819495374,
+  "finite_county_change_rmse_pp": 7.148977708487242,
+  "points_sha256": "3e71b8bbee2489f33b38f412a3e1bfa7735a6fed9870b5ee802212ba250c855d",
+  "release_inputs": {
+    "spatial_county_mse.csv": "a07b596cafc4b3ebf9b941818ccc14efce45584e1a86e509333670457d15360a",
+    "trained_fields.csv": "09493a77c32f8035105992993851d2f51b865b278b86337c36d810fe8da95393",
+    "spatial_validation_by_unit.csv": "8384528be7568df857df16e90f573de941da4ac6fa40636f7e89830a6933c06b",
+    "tract_model_rmse.csv": "ff0e03b0e841fd72815e697be53752001387764a266346017b2371407d0e0349",
+    "tract_paired_rmse.csv": "88eb628f34064d3b5854ed49f6a0f76fdc0c3aaa8cc403fdb4e286a7aba9523b"
+  },
+  "curve_sha256": "9e1f829ab97b9497e97cb1c8a1d08d14fc40ee30d2a86c49728f4b83cd74ffb2"
+}

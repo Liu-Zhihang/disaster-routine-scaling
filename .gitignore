@@ -1,0 +1,17 @@
+# Generated outputs
+outputs/
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# OS & editor clutter
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,35 @@
+{
+  "rules": {
+    "eligible": "Ida: Orleans and Jefferson parishes; February 2021 winter storm: metropolitan Texas counties in the frozen roster. At least 80 tracts with valid scores in both directions and county decline of at least 15 percentage points, using equal direction weights and within-direction resident mass.",
+    "ranking": "Rank eligible candidates by number of displayable tracts (at least 20 people in each held-out direction), then by number of tracts with both directions, then county FIPS. Select the leading county and the leading eligible county of the other hazard.",
+    "map": "Compute baseline mean and variance over both disjoint resident halves with their original masses. Show tracts scoring in both directions with at least 20 residents per half. Plot pooled baseline variance. Only this supported map layer is exported.",
+    "pair": "Among displayed tracts with at least 50 residents across the two halves and pooled mean within [0.60,0.65], restrict to pairs separated in mean by at most 0.01 and maximize their variance contrast. Ties minimize the mean gap and then use tract GEOID. If no such pair exists, report the count without relaxing bounds. Outcomes and errors do not select the pair.",
+    "case_outcomes": "Within each displayed tract, take the arithmetic mean of its two held-out predictions and observed net responses; paired examples are illustrations, not tests."
+  },
+  "selected": [
+    {
+      "case": "main",
+      "event": "february_winter_storm_sequence_20210210",
+      "county": "48201",
+      "county_name": "Harris County",
+      "paired_tracts": 782,
+      "displayable_tracts": 467,
+      "mean_decline_pp": 31.578296457673993,
+      "eligible_pair_tracts": 16,
+      "candidate_pairs": 46,
+      "chosen_pair_tracts": 2
+    },
+    {
+      "case": "secondary",
+      "event": "Ida_2021",
+      "county": "22051",
+      "county_name": "Jefferson Parish",
+      "paired_tracts": 124,
+      "displayable_tracts": 46,
+      "mean_decline_pp": 37.03137252451347,
+      "eligible_pair_tracts": 1,
+      "candidate_pairs": 0,
+      "chosen_pair_tracts": 0
+    }
+  ]
+}

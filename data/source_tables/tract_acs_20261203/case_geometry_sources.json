@@ -1,0 +1,49 @@
+{
+  "vintage": "2019",
+  "product": "US Census Bureau 1:500,000 cartographic boundary files for census tracts",
+  "crs": "EPSG:4326; map panels rendered in NAD83 / Conus Albers (EPSG:5070)",
+  "files": [
+    {
+      "state": "22",
+      "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_22_tract_500k.zip",
+      "file": "cb_2019_22_tract_500k.zip",
+      "bytes": 1109096,
+      "sha256": "1a87d8c775618092d9c4c019cac394eb88576a44adb2530891d47247c855dbd6"
+    },
+    {
+      "state": "48",
+      "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_48_tract_500k.zip",
+      "file": "cb_2019_48_tract_500k.zip",
+      "bytes": 3861394,
+      "sha256": "0e4f36217a7aeb0e83e7c00798296c0d751a366e37804d917587355caa09d26c"
+    }
+  ],
+  "cases": [
+    {
+      "case": "main",
+      "event": "february_winter_storm_sequence_20210210",
+      "county": "48201",
+      "county_name": "Harris County",
+      "paired_tracts": 782,
+      "displayable_tracts": 467,
+      "mean_decline_pp": 31.578296457673993,
+      "eligible_pair_tracts": 16,
+      "candidate_pairs": 46,
+      "chosen_pair_tracts": 2,
+      "official_cartographic_tracts": 786
+    },
+    {
+      "case": "secondary",
+      "event": "Ida_2021",
+      "county": "22051",
+      "county_name": "Jefferson Parish",
+      "paired_tracts": 124,
+      "displayable_tracts": 46,
+      "mean_decline_pp": 37.03137252451347,
+      "eligible_pair_tracts": 1,
+      "candidate_pairs": 0,
+      "chosen_pair_tracts": 0,
+      "official_cartographic_tracts": 126
+    }
+  ]
+}

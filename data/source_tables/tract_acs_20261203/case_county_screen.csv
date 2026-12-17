@@ -1,0 +1,13 @@
+event,county,county_name,paired_tracts,displayable_tracts,mean_decline_pp,eligible
+Ida_2021,22051,Jefferson Parish,124,46,37.03137252451347,True
+Ida_2021,22071,Orleans Parish,160,7,35.74037343950442,True
+february_winter_storm_sequence_20210210,48071,Chambers County,5,5,34.36147398498874,False
+february_winter_storm_sequence_20210210,48085,Collin County,152,137,35.1160494789782,True
+february_winter_storm_sequence_20210210,48091,Comal County,24,22,41.85035248999284,False
+february_winter_storm_sequence_20210210,48113,Dallas County,524,289,35.69275827685294,True
+february_winter_storm_sequence_20210210,48121,Denton County,137,126,36.92564448091433,True
+february_winter_storm_sequence_20210210,48201,Harris County,782,467,31.578296457673993,True
+february_winter_storm_sequence_20210210,48251,Johnson County,28,28,40.6170508209278,False
+february_winter_storm_sequence_20210210,48329,Midland County,26,25,20.807594851607412,False
+february_winter_storm_sequence_20210210,48339,Montgomery County,59,57,42.63598821278088,False
+february_winter_storm_sequence_20210210,48439,Tarrant County,357,282,35.68727243007618,True

@@ -1,0 +1,32 @@
+{
+  "projection": "NAD83 / Conus Albers (EPSG:5070)",
+  "county_positions": "Interior representative points of Census county polygons",
+  "cohort": {
+    "physical_events": 18,
+    "county_events": 118,
+    "counties": 103,
+    "states": 16,
+    "census_tracts": 10728,
+    "device_event_records": 975092
+  },
+  "inputs": {
+    "data/results/continuous_118_20261203/amplitude_roster.csv": "6da4e6e7556579ad28489f66f050534101c666edf4da84c4358632adef143a86",
+    "data/results/continuous_118_20261203/spatial_coverage.json": "e7413f5ddeebbd327dca223f1c531ac5ad93d9e28a9dd71f76b04020792b33c3",
+    "data/source_tables/people_place_figures_20261203/ed1_event_overview.csv": "269213eb012e60ade430f289dcbccec5695aca006c927bde05753a2909efb958"
+  },
+  "census_archives": {
+    "cb_2019_us_state_20m.zip": {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_us_state_20m.zip",
+      "sha256": "7eec66f1bd9a3b6fde57fd1e159181918b672112119ffa4664829c592597a596"
+    },
+    "cb_2019_us_county_5m.zip": {
+      "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_us_county_5m.zip",
+      "sha256": "50406badf66d4354a352c4eff4be4b8ce79c3527a6fbe32ac206f47b5086a450"
+    }
+  },
+  "render_inputs": {
+    "conus_states_2019.geojson.gz": "280ef9d7fecdda3c8c6533bf7c0604292e1ad1d1f753b2eed4695a510d6f0567",
+    "county_event_map.csv": "bd5e6985d1e0bf9a45bc67d1242576e23916b6bf5c35fbe3d34452e9310423dc",
+    "ak_hi_states_2019.geojson.gz": "ab720835a5aa313d6b45d3daffe16102326c4ec78378a35bfa2ba67dff9dbf39"
+  }
+}

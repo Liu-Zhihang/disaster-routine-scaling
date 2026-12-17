@@ -1,0 +1,26 @@
+{
+  "release": "2015\u20132019 ACS five-year detailed estimates",
+  "state_or_territory_count": 19,
+  "counties": 99,
+  "public_tract_rows": 8733,
+  "geography": "2010-vintage tract boundaries as of 2019; 11-digit GEOID; sequence geography summary level 140, component 00",
+  "table_variables": {
+    "home_work": "B08301_021E / B08301_001E, worked at home among workers aged 16 and over.",
+    "service_trades_production": "Sum of C24010_019E, 030E, 034E, 055E, 066E and 070E / C24010_001E. Service; natural resources, construction and maintenance; production, transportation and material-moving occupations, among civilian employed people aged 16 and over.",
+    "age_65": "Sum of B01001 lines 020\u2013025 and 044\u2013049 / B01001_001E (total residents).",
+    "no_vehicle": "B08201_002E / B08201_001E (households with zero vehicles among all households).",
+    "household_income": "B19013_001E, median household income in 2019 inflation-adjusted US dollars.",
+    "density": "B01001_001E / (2019 Census Gazetteer ALAND / 1,000,000), residents per square kilometre of land."
+  },
+  "estimate_handling": "Negative Census missing/suppression codes and nonpositive percentage denominators or land areas mapped to missing. No imputation.",
+  "acs_documentation": "https://www.census.gov/programs-surveys/acs/data/summary-file/2019.html",
+  "gazetteer": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2019_Gazetteer/2019_Gaz_tracts_national.zip",
+  "nonmissing_public_rows": {
+    "home_work": 8654,
+    "service_trades_production": 8654,
+    "age_65": 8663,
+    "no_vehicle": 8644,
+    "household_income": 8603,
+    "density": 8699
+  }
+}

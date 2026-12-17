@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or aggregate source data, please cite the accompanying manuscript."
+title: "Scaling of disaster mobility reveals neighbourhood divides shaped by everyday routines"
+type: software
+license: MIT
+abstract: >
+  Code and aggregate source data reproducing all figures, supplementary tables,
+  and statistical gradient models across 18 US disasters (118 county units,
+  10,728 census tracts).
+keywords:
+  - disaster mobility
+  - human mobility scaling
+  - everyday routines
+  - neighbourhood vulnerability
+  - power outages
+authors:
+  - family-names: "TODO-Author-Surname"
+    given-names: "TODO-Author-Given-Name"

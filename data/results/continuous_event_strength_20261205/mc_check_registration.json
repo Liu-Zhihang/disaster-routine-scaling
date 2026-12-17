@@ -1,0 +1,11 @@
+{
+  "recorded_utc": "2026-12-05T08:20:07.623838+00:00",
+  "stage": "after primary fits and before Monte Carlo diagnostic",
+  "primary_table_sha256": "766394df55481d55b5ef37a6cd26048bf5ba724ea75dc8fc03b30110ce822296",
+  "reason": "Equal-event occupational trend simultaneous upper bound is -0.0011 pp at the registered 1999 draws, close enough to zero for Monte Carlo variability to affect the sign.",
+  "method": "Repeat the identical event bootstrap on full and both80 equal-event analyses. Use all six features in every block. Do not change the registered main estimates. Give simultaneous endpoints across 50 independent blocks and after pooling.",
+  "seed": 20261206,
+  "blocks": 50,
+  "draws_per_block": 1999,
+  "total_draws": 99950
+}

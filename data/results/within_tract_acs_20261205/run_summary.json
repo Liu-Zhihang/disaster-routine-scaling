@@ -1,0 +1,12 @@
+{
+  "bootstrap_draws": 1999,
+  "bootstrap_seed": 20261205,
+  "bootstrap_unit": "physical event",
+  "cohort": "Continuous 118-unit main roster, both original held-out directions",
+  "device_events": 975092,
+  "directions": 236,
+  "events": 18,
+  "status": "complete",
+  "unique_counties": 103,
+  "unit_count": 118
+}

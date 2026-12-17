@@ -1,0 +1,13 @@
+{
+  "census_counties": 103,
+  "county_half": 236,
+  "crosschecked_old_acs_tracts": 7814,
+  "events": 18,
+  "matched_acs_records": 25577,
+  "max_identity_error": 3.885780586188048e-16,
+  "public_acs_sha256": "b08b42cc41bbbac6dfebec80e73751be17df4ddfa926940481f2ccc8681aa50e",
+  "public_acs_tracts": 10843,
+  "registered_units": 118,
+  "tract_directions": 25577,
+  "unique_tracts": 10728
+}

@@ -1,0 +1,60 @@
+event,label,hazard,physical_anchor,registered_counties,fixed_devices,paired_observed_days,point_defined,peak_outside_pp,local_decrease_pp
+Beryl_2024,Beryl (2024),tropical_cyclone,2024-07-08,9,676,10,True,3.763970682048608,4.620043635635226
+Delta_2020_Lafayette,Delta (2020),tropical_cyclone,2020-10-09,5,8882,17,True,11.47767980038035,55.563915003222334
+Detroit_flood_2021,Detroit flood (2021),flood,2021-06-26,3,34201,16,True,6.55066996593861,5.140883918999886
+Francine_2024,Francine (2024),tropical_cyclone,2024-09-11,7,154,18,True,3.617493265886714,29.028065127455058
+Helene_2024,Helene (2024),tropical_cyclone,2024-09-26,10,129,18,True,17.153654139975107,23.529321282173647
+Henri_2021_NYC,Henri (2021),tropical_cyclone,2021-08-21,23,140702,18,True,2.32861304604146,13.704938737432744
+Ian_2022_FortMyers,Ian (2022),tropical_cyclone,2022-09-28,4,2542,13,True,3.7161424725522623,6.946126470296688
+Ida_2021,Ida (2021),tropical_cyclone,2021-08-29,7,10272,17,True,52.1343046114726,55.47170830265392
+Isaias_2020_NYC,Isaias (2020),tropical_cyclone,2020-08-04,23,274713,18,True,2.3885172908948444,11.878535221890235
+Laura_2020,Laura (2020),tropical_cyclone,2020-08-27,1,3540,17,True,78.22624263008888,66.83116539640804
+Milton_2024,Milton (2024),tropical_cyclone,2024-10-09,4,2285,16,True,10.888685069598733,33.98361572150987
+Nicholas_2021_Houston,Nicholas (2021),tropical_cyclone,2021-09-14,9,97291,18,True,1.3459773806548754,19.12821743204089
+Zeta_2020_NewOrleans,Zeta (2020),tropical_cyclone,2020-10-28,7,12817,16,True,2.138794841680132,24.36172729886902
+iowa_derecho_20200810,Iowa derecho (2020),severe_storm,2020-08-10,14,23334,18,True,3.8446816307702623,8.946079057067418
+oklahoma_ice_storm_20201026,Oklahoma ice storm (2020),winter_storm,2020-10-26,20,36482,17,True,-0.20596681958585925,25.035080350315184
+february_winter_storm_sequence_20210210,February winter storms (2021),winter_storm,2021-02-10,226,499021,17,True,0.3991456324838651,31.690227650560793
+fiona_2022,Fiona (2022),tropical_cyclone,2022-09-17,7,6,13,True,0.0,22.635946713256168
+idalia_2023,Idalia (2023),tropical_cyclone,2023-08-29,22,174,6,True,1.2823101398478487,13.684997388009542
+southeast_northern_storm_20200110,Southeast–northern storm (2020),severe_storm,2020-01-10,4,451,17,True,2.0699436034891585,2.969921138855767
+easter_tornado_outbreak_20200412,Easter tornado outbreak (2020),severe_storm,2020-04-12,24,4685,18,True,4.19117137096787,9.477328625061165
+western_wind_fire_system_20200907,Western wind–fire system (2020),wind_and_wildfire,2020-09-07,7,22487,12,True,4.819369329276476,5.918563423911932
+sally_2020,Sally (2020),tropical_cyclone,2020-09-15,8,33507,13,True,1.234776350578782,36.435043606701115
+northwest_windstorm_20210113,Northwest windstorm (2021),high_wind,2021-01-13,5,10387,17,True,2.044192013139523,5.206790141444113
+december_tornado_outbreak_20211210,December tornado outbreak (2021),severe_storm,2021-12-10,7,3878,17,True,3.201718492359268,13.729328609367055
+midwest_derecho_20211215,Midwest Derecho 20211215,severe_storm,2021-12-15,11,2032,16,True,3.6336200981168885,12.156905473776462
+virginia_snowstorm_20220103,Virginia snowstorm (2022),winter_storm,2022-01-02,15,6099,16,True,0.04238761624503344,23.342219305882942
+kansas_winter_storm_20220322,Kansas Winter Storm 20220322,winter_storm,2022-03-21,5,584,18,True,1.22949837737655,1.3738110666950312
+northern_plains_storm_20220423,Northern Plains Storm 20220423,winter_storm_and_flood,2022-04-22,4,0,0,False,,
+north_central_storm_20220512,North Central Storm 20220512,severe_storm,2022-05-11,13,1000,11,True,0.588561448702564,5.357403406445737
+south_dakota_storm_sequence_20220611,South Dakota Storm Sequence 20220611,severe_storm,2022-06-11,3,17,14,True,8.849404267110005,15.465076604419114
+kentucky_missouri_flood_20220726,Kentucky Missouri Flood 20220726,flood,2022-07-25,3,13,13,True,13.654086237180302,40.703502443039724
+christmas_winter_storm_20221221,Christmas Winter Storm 20221221,winter_storm,2022-12-21,7,37,12,True,12.20871851483593,11.760048247636988
+alabama_georgia_tornadoes_20230112,Alabama Georgia Tornadoes 20230112,severe_storm,2023-01-12,3,5,0,False,,
+southern_ice_storm_20230130,Southern Ice Storm 20230130,winter_storm,2023-01-30,25,266,0,False,,
+california_winter_storm_20230221,California Winter Storm 20230221,winter_storm,2023-02-21,3,20,8,True,6.497855359066023,47.49097875142292
+california_winter_storm_20230227,California Winter Storm 20230227,winter_storm,2023-02-27,5,76,8,True,0.5227611751428753,14.709339853995683
+southern_eastern_storm_20230303,Southern–eastern storm (March 2023),severe_storm,2023-03-02,40,1554,17,True,2.88822036560902,7.088028958080216
+southern_tornado_outbreak_20230324,Southern Tornado Outbreak 20230324,severe_storm,2023-03-24,3,118,10,True,5.320623126388167,18.535286773390244
+central_tornado_outbreak_20230331,Central Tornado Outbreak 20230331,severe_storm,2023-03-31,5,513,3,True,1.0031326682203225,6.198321066585182
+central_southern_storm_sequence_20230615,Central Southern Storm Sequence 20230615,severe_storm,2023-06-14,17,241,0,False,,
+central_eastern_storms_20230625,Central Eastern Storms 20230625,severe_storm,2023-06-24,5,66,10,True,5.298581149443177,20.30419938625464
+central_storm_sequence_20230629,Central Storm Sequence 20230629,severe_storm,2023-06-28,14,114,5,True,13.457797480935396,7.929243825581212
+michigan_storm_20230824,Michigan Storm 20230824,severe_storm,2023-08-24,7,145,10,True,20.377412639268226,24.78116098091369
+east_coast_storm_20231218,East Coast Storm 20231218,severe_storm,2023-12-16,10,1284,12,True,1.6339164118686818,26.81255846155473
+north_dakota_ice_storm_20231225,North Dakota Ice Storm 20231225,winter_storm,2023-12-25,7,71,6,True,8.94612685707767,39.51263891029525
+northwest_ice_sequence_20240112,Northwest Ice Sequence 20240112,winter_storm,2024-01-12,3,119,0,False,,
+california_atmospheric_river_20240204,California Atmospheric River 20240204,winter_storm,2024-02-03,3,51,18,True,11.8748987717631,17.339315081111
+central_eastern_multihazard_storm_20240401,Central Eastern Multihazard Storm 20240401,severe_and_winter_storm,2024-04-01,11,109,18,True,5.7591795407659,11.7571158174438
+central_southern_tornadoes_20240426,Central Southern Tornadoes 20240426,severe_storm,2024-04-25,4,25,14,True,7.740387205456782,27.082147111437965
+florida_squall_line_20240510,Florida Squall Line 20240510,severe_storm,2024-05-10,8,38,18,True,8.45740417934138,20.61317371895474
+southern_derecho_20240516,Houston / southern derecho (2024),severe_storm,2024-05-16,8,69,5,True,-1.0318167598602757,8.217165079065111
+central_tornadoes_20240526,Central Tornadoes 20240526,severe_storm,2024-05-24,26,100,9,True,1.0110702289234457,5.491188685398099
+texas_storms_20240528,Texas Storms 20240528,severe_storm,2024-05-27,12,357,6,True,3.4212593119555734,8.571655031016276
+nebraska_windstorm_20240731,Nebraska Windstorm 20240731,severe_storm,2024-07-31,3,85,18,True,9.514643734547228,11.881616287733008
+debby_2024,Debby 2024,tropical_cyclone,2024-08-04,15,159,18,True,2.6374823572557595,15.792910300448078
+ernesto_2024,Ernesto (2024),tropical_cyclone,2024-08-13,4,669,18,True,3.503133486830369,10.310528481832268
+hanna_2020,Hanna (2020),tropical_cyclone,2020-07-25,2,6216,18,True,1.5950239267858484,27.64109262810686
+barry_2019,Barry (2019),tropical_cyclone,2019-07-12,3,363,18,True,5.165065884655991,31.492053394043303
+dorian_2019,Dorian (2019),tropical_cyclone,2019-08-28,4,6903,17,True,6.970129750224178,55.731635533212994

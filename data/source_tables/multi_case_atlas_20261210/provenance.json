@@ -1,0 +1,1140 @@
+{
+  "daily_source_sha256": {
+    "ed1_event_daily.csv": "3ea28eee121633fa6186c7ae588467eb615f261127432bdd8ff86492c17c3f5d",
+    "ed1_event_overview.csv": "269213eb012e60ade430f289dcbccec5695aca006c927bde05753a2909efb958"
+  },
+  "geometry": {
+    "counties": 72,
+    "crs": "EPSG:5070",
+    "files": [
+      {
+        "bytes": 1460177,
+        "sha256": "b039c6069e7cb232c8d13547eb2560a48bef593e45bf82108165de5423822478",
+        "state_fips": "01",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_01_tract_500k.zip"
+      },
+      {
+        "bytes": 1876559,
+        "sha256": "dd3b5815f18a037d63f211f6da01fc48f7366fc7242ce6bf2c69065b435f0bc0",
+        "state_fips": "12",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_12_tract_500k.zip"
+      },
+      {
+        "bytes": 563748,
+        "sha256": "c0409d649985fadda1c349b4ec044ed39ced1572e6d9c9b93f3b3778f7e3b98c",
+        "state_fips": "19",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_19_tract_500k.zip"
+      },
+      {
+        "bytes": 1109096,
+        "sha256": "1a87d8c775618092d9c4c019cac394eb88576a44adb2530891d47247c855dbd6",
+        "state_fips": "22",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_22_tract_500k.zip"
+      },
+      {
+        "bytes": 1160919,
+        "sha256": "a0a60fdb67c9d99c99a4c9a58c38e7f05b7b38e5e43802a02016a5514a3f3e2d",
+        "state_fips": "26",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_26_tract_500k.zip"
+      },
+      {
+        "bytes": 722962,
+        "sha256": "9bd54b5ae68b31e4aacab79042d04b689d9a5f758f6d12f547cf6612c124af6d",
+        "state_fips": "34",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_34_tract_500k.zip"
+      },
+      {
+        "bytes": 1761483,
+        "sha256": "e4ed39cd98bc03365d96b6588a8ff5e2e2c71134d9afa1ff9fd093286c43b553",
+        "state_fips": "36",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_36_tract_500k.zip"
+      },
+      {
+        "bytes": 834003,
+        "sha256": "a72bbdf9ca26b06bae06fed0085c2720d7989778fb94241f9945d60a5ac166d7",
+        "state_fips": "40",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_40_tract_500k.zip"
+      },
+      {
+        "bytes": 1054592,
+        "sha256": "f5fb2047f26191b5393ecd6abba22e82b879d270baeecb693a255f944c1c966c",
+        "state_fips": "41",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_41_tract_500k.zip"
+      },
+      {
+        "bytes": 1139150,
+        "sha256": "1ace74b939ba0144d77e70581c5b92dd7207e907f3cde8e590caf6e92190fdb2",
+        "state_fips": "45",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_45_tract_500k.zip"
+      },
+      {
+        "bytes": 3861394,
+        "sha256": "0e4f36217a7aeb0e83e7c00798296c0d751a366e37804d917587355caa09d26c",
+        "state_fips": "48",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_48_tract_500k.zip"
+      },
+      {
+        "bytes": 577554,
+        "sha256": "56de4e9332ee16df0f6e21513a51d07341efd3d2dee313ad0ba661f5d001f78b",
+        "state_fips": "49",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_49_tract_500k.zip"
+      },
+      {
+        "bytes": 1579211,
+        "sha256": "65cbca60866609b4ab8326d90b54723cc0b9883cbf1c0a28096798de014f0cd0",
+        "state_fips": "51",
+        "url": "https://www2.census.gov/geo/tiger/GENZ2019/shp/cb_2019_51_tract_500k.zip"
+      }
+    ],
+    "product": "US Census Bureau 2019 1:500,000 cartographic boundaries for census tracts",
+    "tract_polygons": 9437
+  },
+  "selection": {
+    "ed2": "Retain the highest supported severe Ida county as the original hurricane case. Add the highest supported severe county from another tropical cyclone and the second February winter storm county.",
+    "minimum_displayable_tracts": 15,
+    "minimum_validation_residents_per_half": 20,
+    "order": [
+      "displayable_tracts descending",
+      "paired_tracts descending",
+      "county FIPS ascending",
+      "event keys ascending if still tied"
+    ],
+    "severe_decline_pp": 15,
+    "supplementary_s1": "The review revision uses the top three February winter storm counties after excluding Dallas, the top severe tropical cyclone county outside Texas from a cyclone distinct from the two in ED2a, the top Northeast tropical cyclone county below 15 pp across Isaias and Henri, and the top county from each of urban flooding and severe wind or fire."
+  },
+  "source_hashes": {
+    "acs_public/acs_2019_manuscript_counties.csv.gz": "b08b42cc41bbbac6dfebec80e73751be17df4ddfa926940481f2ccc8681aa50e",
+    "manuscript/05_source_tables/continuous_118_figures_20261203/continuous_acs_profiles.csv": "450078e4b35a1e91c5186bef04aae19529047353de406879ed0dff102a549329",
+    "manuscript/05_source_tables/continuous_118_figures_20261203/harris_continuous_map.csv": "231f6ec2d20469f8b2673255b91f223db414605b498656d7467b6db5ccaf3b03",
+    "manuscript/05_source_tables/framework_fig1_20261206/county_event_map.csv": "bd5e6985d1e0bf9a45bc67d1242576e23916b6bf5c35fbe3d34452e9310423dc",
+    "manuscript/05_source_tables/tract_acs_20261203/main_case_map.csv": "031ce8dae0f628257b274b7cb5d25afe22401907438d8f580f64695551f5b632",
+    "manuscript/05_source_tables/tract_acs_20261203/secondary_case_map.csv": "17081c123d9107983d5ebed04e740e7dc98d9d0b837267b9f387b5ff3a113059",
+    "research_plan/results/within_tract_acs_20261205/acs_estimates.csv": "5ddadf9b9bd19479738236096d1cf8dd7fc1852c244ed5144eef35c7924fc950",
+    "spine59/roster.csv": "6da4e6e7556579ad28489f66f050534101c666edf4da84c4358632adef143a86"
+  },
+  "source_unit_receipts": [
+    {
+      "county": "22045",
+      "done.json": "790dac4bf4c089f537a744b635f8f25e6c8ef4673b52994877c2de5d66396021",
+      "event": "Delta_2020_Lafayette",
+      "parquet": "6558ff9fb6b80577f3ebcd4431ff2352f9c6c973220c62d76711a4596cdc07fc",
+      "physical_event": "Delta_2020_Lafayette",
+      "training.csv": "e3b40d47600d62ef8c24c8d595fc415c3146854f41211f25de8860e295756174"
+    },
+    {
+      "county": "22099",
+      "done.json": "e582750829102d53183c667a01389c3930ae00858f545b7da73d2100b982ec06",
+      "event": "Delta_2020_Lafayette",
+      "parquet": "650d14d5f35127e0f044acb4521d40a041cb28626cf77ccbca87e945e045d05e",
+      "physical_event": "Delta_2020_Lafayette",
+      "training.csv": "6fa5fdc2563362717bbe5efba2a565bdba5093df7e0f0308f636985736da2311"
+    },
+    {
+      "county": "22113",
+      "done.json": "6139c36cc9e98362fde461f7d698ad5499a5f2494ca42f257b54eee706e3002e",
+      "event": "Delta_2020_Lafayette",
+      "parquet": "0f4a8bc5c553c318d668e8e16288223ba1410e7d90f9159078e3563e372107da",
+      "physical_event": "Delta_2020_Lafayette",
+      "training.csv": "aff00007c6de37a6de3422aede00ec752486f5f9849325abb3e71c23a2c99306"
+    },
+    {
+      "county": "26099",
+      "done.json": "f47e38d582c06b819e126259f910b71c04ce777f076f75545b70027cdbec64bb",
+      "event": "Detroit_flood_2021",
+      "parquet": "94705ed1e8bcb49daa964a3d586b2975412c8e3c4e6f1d4de9115d9c5ef59334",
+      "physical_event": "Detroit_flood_2021",
+      "training.csv": "9dc27c266c06b007bbdf0cbe926ba9ce46adb52fc263ee92eb39966b48fb9707"
+    },
+    {
+      "county": "26125",
+      "done.json": "b74b500461b92f07993835172f75bbae490d46ec71dcf88e0d1e51474962bc85",
+      "event": "Detroit_flood_2021",
+      "parquet": "31bc36f82a3b3499392dde8f8f8a607b59c6a26a9f20d41fe76cac597d19d9c2",
+      "physical_event": "Detroit_flood_2021",
+      "training.csv": "31aa31777b43713cf6e54a5d16c00282418d963d86422c9630a45621dd3d35a4"
+    },
+    {
+      "county": "34027",
+      "done.json": "48113150df30c78f773083989d320a20e7670207b35da194d54d4983fd987a64",
+      "event": "Henri_2021_NYC",
+      "parquet": "6f2a4784be7f8c71537a650869b9a899c293c5c3d630ff0e7e3a6442eebc513c",
+      "physical_event": "Henri_2021_NYC",
+      "training.csv": "5b6fde060af73824d7c1ffc04442c49f01f1e382f15d58eb3471d8d5e7621ed7"
+    },
+    {
+      "county": "34029",
+      "done.json": "6d0a8d1cf5cd1fea7b06512f3a4c7ef863c5c3997a730c345dd9c09c812dcc8d",
+      "event": "Henri_2021_NYC",
+      "parquet": "70dc2283df807cc128e73abe3eab1995fe9438bbd88b1e0ba3b29b0a0c5acbe8",
+      "physical_event": "Henri_2021_NYC",
+      "training.csv": "00262ca05bc4cac6c4aa27d3316503b9f16067112b85b97dc5fb1402af237321"
+    },
+    {
+      "county": "34035",
+      "done.json": "80bc77d28c757a8a5de03728f3344d6f184beda9eda6e0ea3122b17fee6ee870",
+      "event": "Henri_2021_NYC",
+      "parquet": "e6c3af3e30b8ce07e8335c01cca95ee24c304641df0d0109cc34ea682c6336cd",
+      "physical_event": "Henri_2021_NYC",
+      "training.csv": "04a038152be93eef66c4365d7a048a4a4c18a418d50310c63ea5312375d6fe5e"
+    },
+    {
+      "county": "34039",
+      "done.json": "0df25d52af65a8d3d6fa6dfb6a2906087aac095f37e4851f0c4563f59375bb16",
+      "event": "Henri_2021_NYC",
+      "parquet": "93d34c879341c6bd841e31e1d08245b3d92bf2e4c58cb9d137a76c262b3924b0",
+      "physical_event": "Henri_2021_NYC",
+      "training.csv": "9ef580dddcdae94793c40a0cac85da165ea869a5eea75a926a99c48d410ffd83"
+    },
+    {
+      "county": "36103",
+      "done.json": "292fa149c0ce21c60f352b8865e902ac2449794dd8b0da8ab691dc3075dfcd3d",
+      "event": "Henri_2021_NYC",
+      "parquet": "21cf6a2cdc5653a2eb6a04d8c5638da5a81890168494fdea6a1eb1f1b91cb7c1",
+      "physical_event": "Henri_2021_NYC",
+      "training.csv": "db77300b215369b147eb06683f7aeabebd394f33e5bbd76d6c0d146d7a8f91e2"
+    },
+    {
+      "county": "12009",
+      "done.json": "3b9d7e262698db1717dc2941b076a8c4b798ab2f0b79804bc6bb929c7547db48",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "cc5ba7fff1f3b304a0e6f9573c5e513d9c7384db6a10f2b63447e768c67b0add",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "4734ece6a3d1dcfedb4d45402b15d65f8d79b5755a37c378ad90b3590859daa3"
+    },
+    {
+      "county": "12081",
+      "done.json": "c9f41bdd3279ca12493ba24e700163476655c63752b126b1ced53a2bcf0d5eb4",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "57c1fa1dd5ff28c74d4510dac0f104b0d22ce5201797add7f95482e825b72065",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "8ad3d798262d989b8e71661bfd4fc7f673e894d09e3d27b66b3fce72b872e975"
+    },
+    {
+      "county": "12095",
+      "done.json": "f7570140314e92afff6af0002eaafe66ea0417a932b35e20ae2063b34cc1a4da",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "66cc0fd75aa1ca2af47dbaeb0c890756fd2e54962a5891b234a3f64860704156",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "f966ada0747f62a9a6fe64a98f889b913fd9db872f9f0bdcd0c0eb67998b7666"
+    },
+    {
+      "county": "12103",
+      "done.json": "794685f2c47c14153e980ccd88b79f47f6cc531dda5b15a488a8d02473bd8192",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "d1e710b5aca95f08fc05568af73515a5899c3244dafefaace0130e305b7d6634",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "15731df52f60e51fad17160749dd3f55698944df5f42352cd9e7cc6f9663edc4"
+    },
+    {
+      "county": "12117",
+      "done.json": "eb99514cb8e7b4646197db8aadf3d252d619367cf39880d7bee20f039466d593",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "87ff33d1cadcb2b0d332e279091b963a36d55c2c53c0d33c7aad11549c85d38f",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "595ab025ec9b8bc5faa6157210753464c2fa1b35cc2d12fa25e5b6cb07d3d67d"
+    },
+    {
+      "county": "12127",
+      "done.json": "b4f91a01000806fe98b9903815e4f129bc2cc38088a67b4544738e5dece0561c",
+      "event": "ian_2022_geographic_extension",
+      "parquet": "6f25708de70da558005dcaa1511ea402385bdf12783e33790393f7d0f4a23b2e",
+      "physical_event": "Ian_2022_FortMyers",
+      "training.csv": "f9af3bdf7585ec1e65a9037c27a8b7f567202214707fba4fbdb45a3a12e19a4b"
+    },
+    {
+      "county": "22051",
+      "done.json": "0da63e4e416b0d9e5259a0161a8ca077f8bbdf107654266e3837e881626088ae",
+      "event": "Ida_2021",
+      "parquet": "e4bee972e1615cd30d7b3f488a5bf446fc5ca962d59ec68183a5ecc756bcab49",
+      "physical_event": "Ida_2021",
+      "training.csv": "da78bb519893fcaa362d793059c6bea1e706367e737cf81481ea8feb7bc837e8"
+    },
+    {
+      "county": "22071",
+      "done.json": "28f99740ad6a547d7ac51725c904261f927603287e947ee49b5a3acf0f044efc",
+      "event": "Ida_2021",
+      "parquet": "f966cd7b4fd290fc542afa5f3e13b00c27bec3867a493d66cbb0941988f06a6f",
+      "physical_event": "Ida_2021",
+      "training.csv": "5b05ebc70ee81e6c84e7e72b81be231eec07aeac441b2cc0dcc56049194d4b13"
+    },
+    {
+      "county": "34003",
+      "done.json": "44804221ea0c6044b948f2ed43bf68079601946cdf992b3d8fb28cfe909fb239",
+      "event": "Isaias_2020_NYC",
+      "parquet": "255cee072d275279949549d4c6fa747886a346969c2bd54410c2e024900cc72e",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "258743a253b66098887d6a9204687e1e19cdb73d5c12aa44829bc407b34ddca1"
+    },
+    {
+      "county": "34013",
+      "done.json": "a446706beace54e76d0a0164376c49620cf1543a100af4bfb355ef7fd7f8c8d8",
+      "event": "Isaias_2020_NYC",
+      "parquet": "e705a004a41c9dfbe75bfee7c4edce7c671a7b5c1c23d99f7925709060dbb092",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "c5a5c045c937dd2641cb84799df3a1ac0f90996e02877520f36f33bed114b2b8"
+    },
+    {
+      "county": "34017",
+      "done.json": "ca6e50d40345c94b9fd5e19e3d15daf3c9846bc11d7b807cbcc1916c90f3061c",
+      "event": "Isaias_2020_NYC",
+      "parquet": "865d7a80a9a35d62fdbd830d453bf6e232e9439e02c3461db35cdc7f2cc91ccb",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "ea732c00291c8f56e5fbde5068a849964ece623bcad5013fee038719c166c390"
+    },
+    {
+      "county": "34019",
+      "done.json": "312b78eddcc64e020fc67a49cbf511ae47a99d6f4feb7f9012e2ae1314336719",
+      "event": "Isaias_2020_NYC",
+      "parquet": "7c1ba8d972085e3ac6a1e22ec276a084cc89f89e92ba5e1c639664d6e8197573",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "a6752cb5d33f44a7db016c5723846d341c4b0ff51ba635c11ecf50d5b955eafa"
+    },
+    {
+      "county": "34023",
+      "done.json": "f26b35a85e674808794d854a9bf1617dadf1f0578fa9f1718370497e4ec57296",
+      "event": "Isaias_2020_NYC",
+      "parquet": "0ce843d98ed2f7592cc93cdfbaa3b1fccfad5f0fd4e8dc9893627569ce9f7025",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "f8176753288cd83aec8bbda738f607cdb3dff0f045ebd7aa4390bd4ff2f3f3d7"
+    },
+    {
+      "county": "34025",
+      "done.json": "b41145352b6a2f6f4c609fd6cebcfcec8345e7ae254abeee5c13cb861b767b5e",
+      "event": "Isaias_2020_NYC",
+      "parquet": "e7c73b5c3828d2397bf99cc793ed04c8bc4a63a38f437cbdcbb1f21a47ab85da",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "a6efd476ae591b7aca271de9fbc35e7e6fda6c7bc97ab7ee87a5e2a455af6135"
+    },
+    {
+      "county": "34027",
+      "done.json": "a96b7b7c8c61ade9110140616469ae565d7424939388569158691aa7b1ebf754",
+      "event": "Isaias_2020_NYC",
+      "parquet": "d3eed1976cb1c18509192f6c3f273d07d5007582b1b8708d026465c10dcf46c9",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "979fa3c00babe15e0eee857d7b2a5ce1edecb9b71faca7d403c282299a1c20ae"
+    },
+    {
+      "county": "34029",
+      "done.json": "c426a00d6c848420c71952ffa142376bfa14413c18713f590e4f5fb61c4e520c",
+      "event": "Isaias_2020_NYC",
+      "parquet": "e3403cb36670e3dae60567f7bcc7b0d31116a4fb0a55fb380be1ad7777553999",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "65cdce2702fa3ef4f6e3b380a57bb348357f1d074fe030d859f45dafd8dcc032"
+    },
+    {
+      "county": "34031",
+      "done.json": "1edd48549fdcb640adf2535025f28d258fc20309319d4ae04cb2de1a018a9644",
+      "event": "Isaias_2020_NYC",
+      "parquet": "deccfc34d0dbe3500daf5d8e576db6130479eb82a56b72c87855a20e9c2e7797",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "8e99b80c545c5edb84bfe01dd9dcd99613fcb65f72ec3308254b2538f68f13ae"
+    },
+    {
+      "county": "34035",
+      "done.json": "6d24ae9952394491cceb1a86b14ea7c2fd6cbdba4c306739ce18ba926f3b8ed1",
+      "event": "Isaias_2020_NYC",
+      "parquet": "dec5e5786553c21320b712e383c2f46812dca0e09883bb23447723c2f29a98dd",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "38d4e12d1a557865154703fcbc89212e017d59d6a0c29c92ad54c8124c4cbcb9"
+    },
+    {
+      "county": "34037",
+      "done.json": "0be7306dc38b04a271d5dbfa5b2006bcdedbe9083339f7e336ce216b910d4efe",
+      "event": "Isaias_2020_NYC",
+      "parquet": "de680f1011658f673d7a10cec4305d8e495d530d1212ac3b5fc09cbfb5f6b254",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "b160a4a71ce2e11e44cc2d7581d21bc474629a422a2e12255b8c30acd2d5b560"
+    },
+    {
+      "county": "34039",
+      "done.json": "5f4b2d41ea93907768d10f9c2b360647e7fe71358317c5e9ad805758cad4f46f",
+      "event": "Isaias_2020_NYC",
+      "parquet": "1c88f4843d9dd78d69fb247d3ea7c75eb5fa6a0fbb37dfd0162d19fabd59321f",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "3f69a1761e01526bdea7620d0877e476467703b08f9f58b54632bb3f6adca8a3"
+    },
+    {
+      "county": "36005",
+      "done.json": "2ce26bfa3a0b120124b86448756d25f8c03502b931bee71876199cf40bf7fbc5",
+      "event": "Isaias_2020_NYC",
+      "parquet": "f1af72b6538f65419fc304877d2e01c1439e0a890e6261d191dcc046dd682809",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "f89ff1cce7166f8331660709a9b4c0665078a23f1268e9f781685c76b2080a86"
+    },
+    {
+      "county": "36047",
+      "done.json": "bf0e5199dba7f4db9a323fe74384ec58fa6a38bba8ff14f390329ca8a83eda54",
+      "event": "Isaias_2020_NYC",
+      "parquet": "626815dc08b0d09d2370959fed37f6d4634bd7b1c133656ae1f2c7c75b3c73f0",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "28d5d5a029384a56a846a48e37bac0bf161f887c4959f09848e43fc99c87a511"
+    },
+    {
+      "county": "36059",
+      "done.json": "1e6a475be35d3dff8a85ffdd59c71abb369ca8af503a8d4ec3144116de7910fe",
+      "event": "Isaias_2020_NYC",
+      "parquet": "9af4f4fd69317f1713ab41cf3e5840fdd39d72b926a7ef3c630f14d854b375ab",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "9016cfac9e01fb6f1b1b48160174e65a4150f79707600b0fc8715e7ddb90f63c"
+    },
+    {
+      "county": "36079",
+      "done.json": "d61922dd71a71779aba8de11bcf2dfb387dfe04650e60d06c49eb02c29d6edf7",
+      "event": "Isaias_2020_NYC",
+      "parquet": "3240e8377157caf47a38145ca69218012f3e15e04eef951d885925cffb750be0",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "ee29a5492690c904f225797baaf995b9c040e685848a22af59b3cefe8fd028e6"
+    },
+    {
+      "county": "36085",
+      "done.json": "48689cf846dee0154964402a8b7e0ff4d397e4d68308c0ce0cc3c136f6fe2a59",
+      "event": "Isaias_2020_NYC",
+      "parquet": "28e428172b913bb1833a0cbef32c890948746bf3dfbb2f1986e0ec32ee18bb6d",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "24a3ce60ceab7bde9ab5143441da73f0dc9718a5e3bf2df1b9b57bca78d45bce"
+    },
+    {
+      "county": "36087",
+      "done.json": "0fd9b0670c76172197fc11610d03e20d677085f164cfb6eb8b1756d50036fba6",
+      "event": "Isaias_2020_NYC",
+      "parquet": "60290e21102f69b057160f27c38cec0e07be46114062dd647955687370c175b5",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "2d2d8f3b89423838b5cb3276491ac135ee9ee3b38043816efef763b4881ef174"
+    },
+    {
+      "county": "36103",
+      "done.json": "cb97c92c7a95c50e840c0310289ded15e7bde02835ca099b48079f62a6bc9426",
+      "event": "Isaias_2020_NYC",
+      "parquet": "77af865e68ceef1e1ebf74690f1de261348109423bb0c802ac77fcb1f90ac815",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "ab57d99859a6d61418d6b4b767f519efa32e318018de12c26e41f00e3bcacce3"
+    },
+    {
+      "county": "36119",
+      "done.json": "ceadffc267da4aa593a62a712fca2204e20b71238acf27eb60c8aee08a10e15c",
+      "event": "Isaias_2020_NYC",
+      "parquet": "2b7b9f058b9b12feca2d6d7223df94c9b56b59d2d01fed5da3ed1c971b0d74d7",
+      "physical_event": "Isaias_2020_NYC",
+      "training.csv": "a8caef7c350084c50655524ef7fc1858c054347ada2723421e427becf5915918"
+    },
+    {
+      "county": "22019",
+      "done.json": "3e07101634bf57b3ff684ea93435f568f67c51f8aab66d3712fcf9f2e330caa7",
+      "event": "Laura_2020",
+      "parquet": "f671254e55a0397648b7b89beab5fb2d18ae3bbe995e867a1eb1573b88caba52",
+      "physical_event": "Laura_2020",
+      "training.csv": "c1544063cc00d3ee597ca30993c6d129e23e23ad182b3c5ce60959251314d144"
+    },
+    {
+      "county": "48039",
+      "done.json": "c5b14119de9f99f23a48196da74ab405b731a43ed813edd2c3c43d101a9b7f10",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "c310b8a15a98b1b580e6ae3034fbbfd3cf61ab51f34c6727545f01ea5c92a103",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "f017f22ae69b02441da4719e7dd00a511f0cfba2bd7bd9d5c0e44695cfdb6582"
+    },
+    {
+      "county": "48071",
+      "done.json": "09f755ab1c41e93189c90cd6e2fa205dbcd1824a026d8774cccb8b0019ef0f28",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "bcc8b1a99a1843c2f0690ccad583953576a5be24ea06cdcd855b269ec19e1b7e",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "48a9bc05c7f4c14a38cd18906b69597437b5fec9b632112920a93492919359f7"
+    },
+    {
+      "county": "48157",
+      "done.json": "39d56cc9c127df9602f698f5d8c02c60e0cc4efa29b9563d80baad5c8f652f5e",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "63569b731fd5e98020aaf1f497b20306b262a6329bd2bb1b33cce9632df6cb65",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "661f3f3154a7fef7b23113a5f8063b7fc95cec9b7cff8575f59ccff7f9bad9eb"
+    },
+    {
+      "county": "48167",
+      "done.json": "e0beeb1a400f10d00b1af7647556dd8c9e926dba44d03cae649d28de38506ec7",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "db442632adfe94367bc3651987b2ba7fdae783f129be8ce12781559636fffdc6",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "65c950327f2a7cf9a342e34bbf30b17052344894e7b940b5aed69fbcf8fa56f2"
+    },
+    {
+      "county": "48201",
+      "done.json": "84b31b4adb89f38ff3985ecceb29dd8682314129f3df4a1360c3e889824490b3",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "5cee2b9226b321c78e059e2b3cbae0bd544c729284bc56eba4c1788497f792a8",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "e5128dcf520d91a4e68aa92e189b073d996beba65185d5aac671e00ee9ec7c53"
+    },
+    {
+      "county": "48291",
+      "done.json": "c9d4306f899817eb9fa9ae6a6fe32a4b7b7618f1aa4b534726cc288f9d3fedbc",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "abd85898f01d34bb1f4d3d3a2473984f73b4e9d0ffd602d936687366c2d3f6eb",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "fff8063036896e8375b4531461edf4a35dae6f1208e6073e97cac2380939d396"
+    },
+    {
+      "county": "48339",
+      "done.json": "531587bb7a75cb3b83498e0448dbb224e9472debd734c3bef17de3df04f5dfb0",
+      "event": "Nicholas_2021_Houston",
+      "parquet": "b3c48f8ba9f184eae8eb635780ebc02f5990dad58ba68d78e7ac581949252626",
+      "physical_event": "Nicholas_2021_Houston",
+      "training.csv": "571127a49ff1789549005f695639537a44cb3ef91be9b8fe04ee7610ce4e815b"
+    },
+    {
+      "county": "22051",
+      "done.json": "d146b9b783a0378de02636cb7db81fbcc32209c8ce670d30d3b5cfde72bead95",
+      "event": "Zeta_2020_NewOrleans",
+      "parquet": "725cb7e2e57d6c4d92cdab33c3e5eebf04335c7caa3d83f1db60e19834f7a178",
+      "physical_event": "Zeta_2020_NewOrleans",
+      "training.csv": "8fc96213376e1405be980d74d3cbb0fcff9e9ef295d0bf51000318c89ae8792d"
+    },
+    {
+      "county": "22071",
+      "done.json": "511a8ab368dad6ea9b88cc6358ca1482a289b4cc81d83db47d8034bab9772f10",
+      "event": "Zeta_2020_NewOrleans",
+      "parquet": "878cdce1527c2e60526c6c7782b98a0e192b7756d138400740c6c8451dbce0c2",
+      "physical_event": "Zeta_2020_NewOrleans",
+      "training.csv": "88b0441e35df361f69ea6e45d987fd001c105f8a93dfd244f5c4ee973eee39b2"
+    },
+    {
+      "county": "22089",
+      "done.json": "6bd9704e3105d5f6fd7e41562b3bd186259adb2743a63b89d5550c5ddfaf4393",
+      "event": "Zeta_2020_NewOrleans",
+      "parquet": "044fff61d6c15d534f4f992775fe7f9ec57d0291015622d84d7c1de0781bcd88",
+      "physical_event": "Zeta_2020_NewOrleans",
+      "training.csv": "0fab3063c8f83a7f57dc1ff192539e254ebf205d20dc3d64f4a4d6ca10221352"
+    },
+    {
+      "county": "45019",
+      "done.json": "5d225f3fa8ee3acb54e2296cf446717e800c5d25d3f6c9eeed23ce60e6021949",
+      "event": "dorian_2019",
+      "parquet": "70048b96caad0878a6f874d74c0bfe7ede06c1bca310d9aa3425c1db77b8e83f",
+      "physical_event": "dorian_2019",
+      "training.csv": "6c1a39fb0636b034765d181fbf5f0e317185af7644c8c65b7820e94e2f60ee4d"
+    },
+    {
+      "county": "21199",
+      "done.json": "ee2bf94016b73e5874a86e116db534c98efca5dfbbbc83964ce5d187af69102c",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "bd9c129501518e1f17adbee3ef01087c8f50dc60cd06fd8ba18124e0c69abb99",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "2f387214e5af21a39a63c28605bc01ee30a3d1c776ecf46ffee2dbbf3d60e177"
+    },
+    {
+      "county": "22009",
+      "done.json": "56434e9b974509d3dc2944f1c7885d90df94d633ff74816caa41f3c70d97f781",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "f3ef7f4b568a53d7d45ce1416ec8d981da2734a2b0559220d9a4f4f17d63dc53",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "7c94bf34c92f11abf92169a72a027f8e3d13d5786890d95918b3be5bd638559f"
+    },
+    {
+      "county": "22033",
+      "done.json": "92d4f1172de4cbfadd695c1af8400c403d1e7b97dc80cc02c4a99dbd46295500",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "43eb8e95501c9d93e20435a2f4ed67472c347c17597b4231f4795bd6247c9e23",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "dc4d35651ca9ba2de30da1950feb33decc17d20a5ea9c06ebdf381436ca975ea"
+    },
+    {
+      "county": "22063",
+      "done.json": "cad231d54198619c48e011d946828932e8eea951a0365e380c1e73cb15ce51e7",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "71ba0c8d29d48222250032c8b42aa09c422f1bf676319ab4e47d270f2559e44c",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "2a614999ce4691bad24943501fb15a8dfdcde0b49fcbef6163c6147adf4bb6f4"
+    },
+    {
+      "county": "28049",
+      "done.json": "09eb35db43c68f790ce1eca58db33e15be5fdedbd5189217d2c8d859fcf4c029",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "046e6b9575f2c880ef5964d2f7ef4b0989f9c75c0699c7b125c78d761f28d0e6",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "649c6f7f1aac203aecad3e93a9c77b3d99343e4750b4f84fa96095712cc5ae27"
+    },
+    {
+      "county": "41005",
+      "done.json": "75bd4d504ffa0388c376598339fdd8d0f20a778892f3cfbc41cc63a945e9f749",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "035c39904b3cdbe708690daea5bbb323e790f60f67eb2c97843927da03ab3214",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "ac411994330aa9c08718ee08e701e1ef435482578f270a72d3baa1b2c9516fc3"
+    },
+    {
+      "county": "41047",
+      "done.json": "5b87839b0086931d9b1fd364dece33a1580d809e74ee81c49a5754a8f1074503",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "e0e548a02c0b7879f3c39f54b67ed5a87a6200b9465c39f1d352d9eb34163a00",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "a323fc556a5566a85a2397b6c1fc9cc8d4de5c51d11f3aa5fb39bbd04242c1be"
+    },
+    {
+      "county": "41053",
+      "done.json": "c8a40e4210f61747fba78fb5e4f47ce2dcef577190e1c281a8e86649aff2bf33",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "440b0660e170611a17f0b1982ec7366daa58bb98f67fb0da5c093405228417cd",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "cdc854e3926d15032e90f9e8c7ffb4d0ae668b4544cf255036a3cbf13d0f2854"
+    },
+    {
+      "county": "48027",
+      "done.json": "55c34568961e23cadaf9c9deaf28ced4b7e4ed867fe98de35ba559345138264e",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "410cd2949806541d1b986131e2a4cad31f374f81c141345542ae7c30cd2b3c9b",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "7f45931c4474ae15176efb30110f3dff6b045bdf91d1aa507310cb7402723402"
+    },
+    {
+      "county": "48029",
+      "done.json": "18680648095c7b6cfdb39d2ad66890772dd32a2e433084be67e690699acc7e43",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "57df4b5683bb8e1ece787069100cb2e9e402e47997c31bc5335e4ba934ea390b",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "c26519c2d861d038997edc518e7defb545665e9cf30af657b00fab79e42ab0be"
+    },
+    {
+      "county": "48039",
+      "done.json": "81030939a274206f6ba509ffa38727704585744669bea3338dc8cc6e6a9c0f18",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "0c751cda730afb3fd13337f1d1db791fde8f18a761545c1152241ec7fd975ca4",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "52aaf82570e5ff8138e9bbafcf5deef0e52f7e7fddb3935588bfa3659a66a311"
+    },
+    {
+      "county": "48041",
+      "done.json": "e1537a3378b37f32c5e35b1445a40f318516db1caa0f67f69394f14f1034f525",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "fb0ce5509ef5689dbdaa9dda79ff05e409a22b659faf7c1275580cdbf04b68f1",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "457eb6afd07a8f146e462c3616b3d8f92e918a30a037b12105209197802988d1"
+    },
+    {
+      "county": "48061",
+      "done.json": "301cb8ef69f01584a6a5a0b5037a596ef8e078797707339e62fe26d0be60f8a8",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "5eee07115e811f947c6d125162f1d5df4379ea66190ad6efa7cbbabbc61ec849",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "77b4d899ffc5480777f9034f72b84febc7e15e07819a9521545d057168f1875e"
+    },
+    {
+      "county": "48071",
+      "done.json": "a1519c457ba92f4e8789f9043d922d861e5fdcc092824f96a323783ca2cad87f",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "64707a0a793ac7367dd6e5935cbe6565336e02b00e3c69f0991c698feb151dc3",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "1a9fd03d3c02fc4749b3ef27d4e17de7475e90fa11de696592bc915a89bafce1"
+    },
+    {
+      "county": "48085",
+      "done.json": "47a387d1d4b17000f4f4ada7c372f2ee0f5bf2ed907431d00f843f3eaef9daa9",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "fe16e3a0c48f668c26c6f67d1ee32ef0b04fa2c2eb1027d7ce12e40ddeee28d5",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "b3e49351c90db8a46b8d44b06896d1474d02ba17868c7edfb42af71a8226373d"
+    },
+    {
+      "county": "48091",
+      "done.json": "cfc4c536cf5f1e72b7bcc4cf459c1e5d2a145d29ff4e9619ad4368b4a80cab0f",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "fdd649f1d2aa8ae0627770056fb004c8beadaf1fd4157aabcad1e3b8eb1e396f",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "9317491b2cac73f707e52961a9c9fdc2aa592d97a5cbacbc9e45774d02f3e96e"
+    },
+    {
+      "county": "48097",
+      "done.json": "f7503bb45aa204b74068db092db57fe3697e15a357ec8ee0b4ee7f173f78b007",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "a1502bbbf802f77005e2d802bb11b58131ae46313f013409d0217a5638966aab",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "1922f41dd8ab925aa5a805c31f9c167268e601e8f3e1dd7b5c3a8b3d52de50f6"
+    },
+    {
+      "county": "48099",
+      "done.json": "6906adf21453bcff5ca892639fc68c18c8b905f53d6237220a14ce2ac641453f",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "0379c2c2d6b40b011ed19ad65815a226aeeec8d063a99eec3a7220cadc0e5097",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "e21bab177c74b385afb385ae806fcc7cc1cc49c7c17faba89b50023aca2c7b20"
+    },
+    {
+      "county": "48113",
+      "done.json": "2b5c585923f366f838f84052a551fdf13678c0832b25e4009bfa057f20c93363",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "0842a384d9ba80606d5d50c7a0e7e3fa53cecb5db9ed5f6713d575935b507bfc",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "46ce77acd992d97d923eb3f33a7addfff6c83687192addb99bbe94b409e80a5b"
+    },
+    {
+      "county": "48121",
+      "done.json": "5e93576281362ae6c36392b9d396891d206976dfb9428101bb7d445d7290bb01",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "6afc92eed8c33b8996f4389e94effe97a14ea532c1fe2f04589d37288f0f2b72",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "47c616a7683be41be73f000b2a154c9081408130fcf82b488c8c22bffd7ca310"
+    },
+    {
+      "county": "48139",
+      "done.json": "36c409b34aa1011e4a88b21a936639d8157c378e495317ae25da651a00c3a811",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "da831a4372a211ef9808f58285fc7a20364a3b928521e2a49c1bc28b2a81074e",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "56b37b6f93fa503c451c162a8890c3cbce2d6575270162fa0c1221692a000539"
+    },
+    {
+      "county": "48157",
+      "done.json": "e39be29801aa4f7ba638e27bccb9eefd93d29cfab412312bde5f88e77118e1a4",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "1ef84c714ce77ad2118276ca46f6e30dd90d9e40493c3b2c3dff51d54d4350e8",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "a1340b6ead3d80a6466886d5d1c88123fe6655b6320d5ee0bf48afc15f311836"
+    },
+    {
+      "county": "48167",
+      "done.json": "d19bcd34c68f35c59bfa3d65f743f621ff5090658c54f8418b475d5b228c36e0",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "32a422394f3554be603151c7348aae305a9097d10728c142d0e77e8b73f134d5",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "73fa4350534db706067211b2b14e73c22198ccfe4298ddd1e0148b3d47ddad34"
+    },
+    {
+      "county": "48201",
+      "done.json": "1491253e288e36164242c0da52adc34171a0a675354694246e6974a3d5417256",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "703fc219a2f222d7b4d5192a568d961a38a79d9e36389a5ac1d3f3f742a6f47b",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "da1ac83337f7fff1794523f289dc1895ce3a9e11296eca783f66a7e534b20582"
+    },
+    {
+      "county": "48209",
+      "done.json": "b9beb8f252a558743cf8927f82eb8020988c8c6622fd892b802814063199bd5e",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "29616e893ecc6a58d784be71f96fd6652429ea0e2c5b96d480d15295108030d9",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "310bce838c159f6506f2e2778f250d070a5170512da731801b0403d3e5b347e7"
+    },
+    {
+      "county": "48213",
+      "done.json": "9386abff5c524a9abfe6568ca93893cf5ab48ea494821484315db97d825e36ac",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "3d5f599821e65ad58ee7c808178dabab4bf46c083fe81d15a15d83279d410104",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "d47fbee318247ff95bb070242b10b7677261b6050c649b3c1c2af5d19abc1413"
+    },
+    {
+      "county": "48215",
+      "done.json": "6a3c0c24db41e022dfe96ed0f3a0b1a4d7020151c9a786721697f2402126e564",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "596631080e2bb1df5bfba89196152935baf0a7dee052a2762f56f93baa396bc0",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "15b8f510aac67ee159fb7a5a65c9c6845fccfb371077d18a03730cdd8d8e1f51"
+    },
+    {
+      "county": "48221",
+      "done.json": "8a462606546e95efaf88e16b28f89d4ce5adaa611c4aece96283ed9c41095c0e",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "355ee7327105cdc33e4804bc411bcc1592af53621f254af316202dd8536b9fde",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "0e69294d23e1071cf65b1cb63b7a26e1a8206ed3df20d33ba837743e9abd95da"
+    },
+    {
+      "county": "48251",
+      "done.json": "bf651fedcedc8bc55d4fc406991d0478f4142d0e566b144c9e01bb1516db5671",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "1f874e5a47e074e421d2144ad6b25a0617271a36d6a84f7625c1b176f2ee9a47",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "86fd9308be2d40c9672f2ccb2af4a6ce1a32f5bc2fa52a57c3bb704dc286b694"
+    },
+    {
+      "county": "48291",
+      "done.json": "2eca372b9d85598f980ece0e889e389085fa340d5bc552d1b0427fd0bb02f6ca",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "eaefa05c964dd13fcd6c791f847e11d7b2000b3a1d5581ce0ebd72bcd8ca935b",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "d432824edbe1adf3f01d56439710adced75fac273a860461e58dcf6c6b18182f"
+    },
+    {
+      "county": "48309",
+      "done.json": "b4589f4f60fb6b7c9913385857ff56de65464d88976b6204b69544ef4f307cff",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "227619799683f8a4d433c5289f3192a390594e4acf8060b359361d1002a41e62",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "6290d67d5b8102e7633839998dbaafa0c0f075762d5c4de6ef84a02afd64584d"
+    },
+    {
+      "county": "48323",
+      "done.json": "3369d0163fefd10d79d4195d21b8247e5a8516bae6cdf45943f819bc7bd2c49e",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "26338dd6b5de9cfe0e0df2e4b646ecb857c20910ccdf42a770d38420c9ba02cf",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "5cec56af411946cab7e79fabcf932929c2e810d76f566c683e04db49619cbe71"
+    },
+    {
+      "county": "48325",
+      "done.json": "c24393bd51eeb5b8b9943f298185070ea737d67f9c69e1596e51844e2e9b8872",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "5e4d25bba35c6ee185143d9dcad95b2445b1f2a7291cfdf97a849f13a33673f2",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "74b2a36d0842f0da87e9590407d031ed653a362a6918d2d986fef88436e285b8"
+    },
+    {
+      "county": "48329",
+      "done.json": "2a94217f262b2f1d0eb4f87ff1710e0fae003e27d7921d352e68c18e07ec669c",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "714ded5b73617f33eba51732d58aef6aa7ef5664285f655cd783002aac026c02",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "3a9094e4b34a0102d5ada605333ae2f5e02d1ba46be0fdedf4138460e5156f39"
+    },
+    {
+      "county": "48339",
+      "done.json": "2ad8d7810a833c4aa3714fbb8e3f1890e408927a4d18e5c04c0c4e2166c943ef",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "7f3fa38f51870d9d60a7f7031be8c3c2bb35a20a9cef5839702432b6ad818bb3",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "4ef4f9525de24dd18910b8b47aa6437a45f1460a57d5e2e1081c9300fbb952f9"
+    },
+    {
+      "county": "48347",
+      "done.json": "9a1e16bbae1e0ad1273b3803ef2f8da43735bf6597fbb6a4d194b042c177f6aa",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "2331a83f99b1c55ea715a43aba1ad4c312ccf627334d8b713832ac1738f66711",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "baaa0cfc5b846d6b7310f36ab397f07ae79b867592b23d08a56b6bdfaf0da13a"
+    },
+    {
+      "county": "48367",
+      "done.json": "1d5700b02b61fd3679adfddff324e5710d40f8bb29398afa86e94d5867a4c4ec",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "d67fda77e658b0e12f0901323d97eeb898e5bd40d7e4749d5d26723aa0e448cd",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "57a4b24e7df1fd1bb987306d083bc2b90008d6b2a3befdf56f39e96928f103e3"
+    },
+    {
+      "county": "48423",
+      "done.json": "d0d56eafe3550f2a104e35b1c27f9f56cd33213dfd3e27ad104f7e484822058f",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "af3c8904acc82f9d8f3be48e84985a1587017fbc9f7ff786b22f4da396d71fac",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "f770c72d20c9fe04ae1db97b082294e2f5f486e4794902a1c8a3364b861bd044"
+    },
+    {
+      "county": "48427",
+      "done.json": "dd512ef99a853c7977e027c0744ded8facf275c98dd183a9b24eddcda05ad330",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "d3aa697b668430c1dff1963bf081134e195fab373f3fc8f5e234ca2d72c38c72",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "d76370f0dc1215e801fcce78e5c594853636a651b1ba25ec67bb91d328c5b3c1"
+    },
+    {
+      "county": "48439",
+      "done.json": "81b46a5db4fadc06550b933f6958ec5b34ce6dcf56d7bb684d58c1c8afa71b57",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "f6ae703df708334797972952ea1b12c4d6767dfc53c4761745b8459d55218e76",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "7cd3b3d3fbbc63710334b86de3f064def1d1d3ea8125356bfc766bbd7506f6dd"
+    },
+    {
+      "county": "48451",
+      "done.json": "b27428093790263125654cd34c02834123ec65701c906de96408b5fa5aff287c",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "3cbc6bf49cf7bbf387cb05a21884d5558780f15c8797cab5a4eae3281c78ef2b",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "97acb005bb9db9af4d9b6c9f4573fac4f0e7a6260015427e7a270fd525c0a6bc"
+    },
+    {
+      "county": "48453",
+      "done.json": "af35880d879661f144638905ffa6769ee70332342780537a70b8094e49256341",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "95636c9acb2b3152132daada28a113e8e08406005fb233b87de6680846f1302f",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "752a6a53f9ec2bbe0a59705398101d0f6eac38fd3a40c69a40e817c2e068f4b9"
+    },
+    {
+      "county": "48479",
+      "done.json": "72ba01c75e081d520db39dba695153668076d61f8385162a7a5861fbfbe624e8",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "610585ebc6a3199a6431e49d1d11b8a29b1c95ff4b217bbc6f7c7d9b5aed7b60",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "9da798954ffcb968241a6df59ba5da3f31a8f558a171c69e1df7e1de1bd2f94c"
+    },
+    {
+      "county": "48491",
+      "done.json": "9d3e8eb07f566487960025274efb4f357f732519796e3b7205f8283641698e50",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "845c86da788d9da67f19b4da2cf89c31dcab7f6f737ee63cfc574512a2a09ba7",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "cd25d66281a1d71dd21a79b5580222cfc347fda3ac5ec2f1bdb5c3804fd2bb5f"
+    },
+    {
+      "county": "51041",
+      "done.json": "d228cc3d5a3d6309031edaafd3d6163aa18c4773030f4876f04730c0c28a9362",
+      "event": "february_winter_storm_sequence_20210210",
+      "parquet": "3fb00ed4efef6d69cb81566f4dc58dfe8339b1222f780dc00c015fd282ae9ee3",
+      "physical_event": "february_winter_storm_sequence_20210210",
+      "training.csv": "3ab091e12c1f4b0f48ea33dda02690b25c87e5118ef9bc5f18906dcdebd2090a"
+    },
+    {
+      "county": "48355",
+      "done.json": "40957b7a70d494740262cf89321a89f31c48f43f736c303e12f5e35af6ebf4f5",
+      "event": "hanna_2020",
+      "parquet": "bc272ec3ef1d0fda5eb44492f0c335633b4571c5f49c877d23663b1dfdd66ad9",
+      "physical_event": "hanna_2020",
+      "training.csv": "504a2703c87994e8afe32e6a60e58d500644ce5cb57c374129188a08630ba060"
+    },
+    {
+      "county": "19103",
+      "done.json": "0db4988a93ff4cfce5531c1fb81c0b67a7472ba58bf07bc36fe2b3aa26757846",
+      "event": "iowa_derecho_20200810",
+      "parquet": "ec0ddb92844a8157909359116a5bacc341e51d722117d200ef4c6898ad2e0233",
+      "physical_event": "iowa_derecho_20200810",
+      "training.csv": "43878907c88245d94d99a71f89f433fe3cba5068db67dd4929ceac91eca201b7"
+    },
+    {
+      "county": "19113",
+      "done.json": "f6982efdeef11f82f395a4ba07137cca43232e7bb8a62fd3fe81817c6efe6e02",
+      "event": "iowa_derecho_20200810",
+      "parquet": "b83b09e00a77e9a7edb1a6dc049c0146582a9d73f0d55a09432d1d99c447bf07",
+      "physical_event": "iowa_derecho_20200810",
+      "training.csv": "f61fc679a2828140c2d433d5617f443d7cf6c9489c0a6c4d018bd0163d16aacb"
+    },
+    {
+      "county": "19153",
+      "done.json": "abcc5d508b836f74260c3cc63490077f8de1d02531744c21f64f441537bc8768",
+      "event": "iowa_derecho_20200810",
+      "parquet": "0880896c2370f0bc48af17429175d85f927f47dd5e4a1f3813141117a3649fae",
+      "physical_event": "iowa_derecho_20200810",
+      "training.csv": "6a7583d378508665d42b93cbf09016b685bd8c2566702ef818a8528bface58ca"
+    },
+    {
+      "county": "19163",
+      "done.json": "bd5b7df7aa63f2301f7acb85ccd20d5984216af5524a4b2171dadb55d9aecb9b",
+      "event": "iowa_derecho_20200810",
+      "parquet": "6778b72cdbe73ba928992a515ec9f0152e8b6736595bf655c456b0aaadab2bc6",
+      "physical_event": "iowa_derecho_20200810",
+      "training.csv": "009dcd477b8d4d1b9cad05558e49697fe679f546c4d8c266edd13d62b49a5b2b"
+    },
+    {
+      "county": "19169",
+      "done.json": "750599fdf6847f727612c48bf2acf3837b34f3bd4e0b60eb94474d8d5448b918",
+      "event": "iowa_derecho_20200810",
+      "parquet": "4ffcec04b6938d29675746adfdd2d0e8b04235287a9c5f2f3ec9db2b0a3232c8",
+      "physical_event": "iowa_derecho_20200810",
+      "training.csv": "a8d1b765eda1a5b384def0c6bc13efc64c8b26a6a7839496006a762d226cb9c4"
+    },
+    {
+      "county": "20169",
+      "done.json": "2ffecb6ce4f3d584d4dde7a3b67a12c8fec8606ebf1e4904c2359d5475225778",
+      "event": "midwest_derecho_20211215",
+      "parquet": "37b196ce2d877a3c2a6907a18fa2b4c72c5410e09803e0510d1e985ced85b42a",
+      "physical_event": "midwest_derecho_20211215",
+      "training.csv": "9e488a28282e61c509f35741d1babb70297574c0eff07348f5d45881863f61d9"
+    },
+    {
+      "county": "40017",
+      "done.json": "c24d749c9c63a41e21b438e8469fb35e90adf789a6224e7d0fb63d772697a9d7",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "5335d6655008ab27d60138d12f1cc59f3b0d8ec8a082ff569f3d162a8c11b1bb",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "cc181ede891eedddb68b82f32355fa60f6123d1f29e3960d2cf852fb1b159126"
+    },
+    {
+      "county": "40027",
+      "done.json": "cb62be60695892dacecc892bc07d1e3700350ef383f5e025a49d583591c53e7c",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "af50b2a2d79f97561db4e3290d24f95e52bd3f8010b27f567c38bad12f1244c4",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "171e82ddcb960a31ec1667b795badbf7b503969341ec8e9a222a263ffb936ee3"
+    },
+    {
+      "county": "40051",
+      "done.json": "b6caee8cf77dffef5f283e3c504271cf644df222582faddff312b2d8b6c55452",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "b0ce7db27d5776af3adb1dce24631c759c9057b03642facef6ca7229ada4b4b1",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "c537a2101c87afa4832e478eb4dae56cb05b0a56a0401ae4ac1dec5c1185783d"
+    },
+    {
+      "county": "40083",
+      "done.json": "fc602bd932543cbb20bc2bb3b34f3cd3245c2472847341ff6928c62e66d82a9c",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "5ffe66e72a31805772892ed465e3b862ea6a0e8c13a6d233f326a45725b8e307",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "5ae2fe7e6a4a27a1c2065bfbeb715f6f92d6d60631e9f1330fc9c8f72503c715"
+    },
+    {
+      "county": "40109",
+      "done.json": "74b74cd355317810e170dc74bd48450a0f1871be604311a0691a0009d0e197ae",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "305e6c2e2df9740c6595b4cc5d91196612382642e6149e3d5d420b1cd519b970",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "e7e5de0f01af24af76cf248a2014892862699817ce0f413e1f169a9fb2ee3f4e"
+    },
+    {
+      "county": "40125",
+      "done.json": "af5f32323b217a2474a7209a6c5e2bdaa73baa0d7fdcc1d425ff776196f6329e",
+      "event": "oklahoma_ice_storm_20201026",
+      "parquet": "d74f70e761d7ebba73716918fc87a532568017f0c0c4d46c0fe755c8aaedad47",
+      "physical_event": "oklahoma_ice_storm_20201026",
+      "training.csv": "6480f3c0aa86028808a0df576b3a1b71c87ebc87008260b3d28e85f46674d066"
+    },
+    {
+      "county": "01003",
+      "done.json": "c96c3c6748db5ed686eaad9bab77dea30d9f65e28050e9ff683604d3e9c18d08",
+      "event": "sally_2020",
+      "parquet": "63a813cf7cd4e6172cf5d6a2be330c2a71f3c3def448dbb6a2f7df79db12c9e9",
+      "physical_event": "sally_2020",
+      "training.csv": "f1f80b0f14b9ea24e44bb8bbc69941d5848a7e5a9c01a61946f827c685482b28"
+    },
+    {
+      "county": "01097",
+      "done.json": "705fe6524a85273ce9be19e1851e6f6339cc4378f9c992fdc936818b2234a035",
+      "event": "sally_2020",
+      "parquet": "77dbcd83b16b6acabdb0f9594707be7ebffc8f6c30aeb627d06a5583ce910848",
+      "physical_event": "sally_2020",
+      "training.csv": "2f21d097bdbee7e1887bca4338cd7adefbd0dbf8b76cf6830b0556aea540ff3d"
+    },
+    {
+      "county": "12033",
+      "done.json": "9393267ed474a8860a6076eaf894d3dfc7738b247dc3501e9bed215cfbed8c44",
+      "event": "sally_2020",
+      "parquet": "a65054dd17d6082f5129316aa7fedd138b1ed0c0e1249134d16d898ab9dfa443",
+      "physical_event": "sally_2020",
+      "training.csv": "95ede1b49b243a4ba137bad20e4ed782ead5d1726cccd8f8b7dac0c9e41de42e"
+    },
+    {
+      "county": "12091",
+      "done.json": "dbec9243bad271969a15d336bfbacb23c957369083bd966feb2b1fe244e4d3dc",
+      "event": "sally_2020",
+      "parquet": "c879d6243b831fcef5b9c36d1ccf034e7d10dd7cd131ac169c242e17fd1d7e6e",
+      "physical_event": "sally_2020",
+      "training.csv": "3b06e3c0dfeef06ff7ffde3dd7d6b81273b0cd2ab196cbab265498ed1effe0b8"
+    },
+    {
+      "county": "12113",
+      "done.json": "c44a55da23571dbf46cfdab93a98846cc271843d33370cbdc972bc6f165945a2",
+      "event": "sally_2020",
+      "parquet": "6b61ef613a0c1b295c203f438e680abd7601b4b7c27252ba943b2b86b4c0c411",
+      "physical_event": "sally_2020",
+      "training.csv": "9f47f6a05bd734da55b7297778757c2fc10460f125afd30651888949185bb796"
+    },
+    {
+      "county": "51179",
+      "done.json": "abac360c2be2967b95db9f61fc56183a57cd1a4a31d009c9bb18d395f2127969",
+      "event": "virginia_snowstorm_20220103",
+      "parquet": "c905d6336bb5c4ee7c92396d5c4677a69c831f8e47f40b87bc8c76086027e1b2",
+      "physical_event": "virginia_snowstorm_20220103",
+      "training.csv": "61e7bf6adb33405fb6fc024b48c2a75491271402b7b06e82609a8129589fb023"
+    },
+    {
+      "county": "41005",
+      "done.json": "5d1270010de933bb528e87f36cc45e82b746e0f63621c9205adbee8d4222a93d",
+      "event": "western_wind_fire_system_20200907",
+      "parquet": "3a29f43700642a8d9d3f43ee939d982f1a36aa0e5984b91c49a8311a14f92402",
+      "physical_event": "western_wind_fire_system_20200907",
+      "training.csv": "c5e3b4728b61bd1f5f6fc0e808e2766f6631f7c83a77b27daa25bd31a948426d"
+    },
+    {
+      "county": "49011",
+      "done.json": "d082b021c4fc13a3d3e7cc80d60267b94efc78aa3809595d7843485535ae44a2",
+      "event": "western_wind_fire_system_20200907",
+      "parquet": "b47fef964cfeb8187fffb61e1e236bde03d68b733ca9fca7ced8f5a5c467fe41",
+      "physical_event": "western_wind_fire_system_20200907",
+      "training.csv": "f4a649cb85a8ea19012020adc38c01849ef06236d392e5c762f6e545c7b302c2"
+    },
+    {
+      "county": "49035",
+      "done.json": "bf784f42f5096e9029ee3d53b965af821956a2b783a268bdb04e158b305725f5",
+      "event": "western_wind_fire_system_20200907",
+      "parquet": "35d1483e4e4b79849b7336daa3d9ee30ca9d4773e2a1f35f114e268d65e39d58",
+      "physical_event": "western_wind_fire_system_20200907",
+      "training.csv": "58d8fe060891953b714c6ccf8f330e85a99cb0249307c2e09d0d3627e99804ea"
+    },
+    {
+      "county": "49057",
+      "done.json": "c2aa3de5566dcd5b537142537e2ee73633cf8431f43a48e3ed65c00e12417e97",
+      "event": "western_wind_fire_system_20200907",
+      "parquet": "46279aad581369de86c8a5a258f7c6925406463bc26bee16e4ad7f9e66b6ca75",
+      "physical_event": "western_wind_fire_system_20200907",
+      "training.csv": "8b71a666aef954696069d88bb0cd7f7b39252683a0e3136824ffe8ff65e2af3b"
+    }
+  ],
+  "summary": {
+    "baseline_higher_E": 77,
+    "baseline_median_shift": 0.3355207162127657,
+    "baseline_units": 91,
+    "county_units": 118,
+    "exported_county_units": 83,
+    "exported_tract_rows": 6727,
+    "physical_events": 18,
+    "severe_sign_counts": {
+      "household_income": 30,
+      "no_vehicle": 31,
+      "service_trades_production": 31
+    },
+    "severe_units": 36
+  },
+  "verification_max_abs_errors": {
+    "S4_E": {
+      "age_65": 0.0,
+      "density": 1.6653345369377348e-16,
+      "home_work": 1.1102230246251565e-16,
+      "household_income": 1.3877787807814457e-16,
+      "no_vehicle": 5.273559366969494e-16,
+      "service_trades_production": 1.3877787807814457e-16
+    },
+    "S4_V": {
+      "age_65": 2.949029909160572e-17,
+      "density": 6.938893903907228e-18,
+      "home_work": 1.1796119636642288e-16,
+      "household_income": 4.163336342344337e-17,
+      "no_vehicle": 1.0408340855860843e-16,
+      "service_trades_production": 2.7755575615628914e-17
+    },
+    "S4_chi": {
+      "age_65": 1.249000902703301e-16,
+      "density": 2.3592239273284576e-16,
+      "home_work": 2.7755575615628914e-17,
+      "household_income": 2.7755575615628914e-17,
+      "no_vehicle": 3.3306690738754696e-16,
+      "service_trades_production": 2.220446049250313e-16
+    },
+    "S4_mu": {
+      "age_65": 6.938893903907228e-17,
+      "density": 8.326672684688674e-17,
+      "home_work": 2.0816681711721685e-16,
+      "household_income": 2.7755575615628914e-17,
+      "no_vehicle": 1.457167719820518e-16,
+      "service_trades_production": 3.885780586188048e-16
+    },
+    "S6_decline": {
+      "age_65": 8.326672684688674e-17,
+      "density": 6.938893903907228e-18,
+      "home_work": 2.7755575615628914e-17,
+      "household_income": 6.938893903907228e-17,
+      "no_vehicle": 0.0,
+      "service_trades_production": 1.3877787807814457e-17
+    },
+    "harris": {
+      "E": 0.0,
+      "V": 2.0816681711721685e-17,
+      "chi": 0.0,
+      "mu": 0.0,
+      "n": 0.0
+    },
+    "main_case": {
+      "V": 2.0816681711721685e-17,
+      "individual_pp": 1.4431122963287635e-11,
+      "mean_pp": 1.6356693777197506e-11,
+      "mu": 0.0,
+      "observed_pp": 0.0
+    },
+    "secondary_case": {
+      "V": 2.7755575615628914e-17,
+      "individual_pp": 7.815970093361102e-14,
+      "mean_pp": 1.0658141036401503e-13,
+      "mu": 0.0,
+      "observed_pp": 0.0
+    },
+    "variance_identity_max_abs": 2.220446049250313e-16
+  }
+}
