@@ -2,6 +2,8 @@
 
 Code and aggregate source data accompanying the manuscript *"Scaling of disaster mobility reveals neighbourhood divides shaped by everyday routines"*.
 
+**Project page**: [How Disasters Reshape Urban Mobility](https://zhihangliu.cn/projects/disrupted_cities/index.html) — interactive visualization accompanying the manuscript.
+
 This repository reproduces:
 - Cryptographic checksum verification (`SHA-256`) and numerical identity checks for all aggregate source tables;
 - All **5 Main Figures**, **6 Extended Data Figures**, and **2 Supplementary Figures** (vector PDF and 320 DPI PNG);
